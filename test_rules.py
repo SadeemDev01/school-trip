@@ -13,7 +13,9 @@ from rules import booking_status, can_book
 LIMIT_CASES = [
     (20, 10, "booked"),  # example: normal booking
     (45, 3, "waiting_list"),  #TC1
+    
     (44, 3, "booked"),  #TC2
+    
 
 ]
 
